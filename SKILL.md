@@ -11,7 +11,7 @@ description: >
   state management, or writing tests.
 metadata:
   version: "1.0.0"
-  author: user
+  author: Makintoshz
 ---
 
 # 🚀 Super Flutter Architecture
@@ -2706,8 +2706,9 @@ flutter build apk --debug            # smoke build
 ### BLoC projects (large)
 
 ```bash
+flutter pub add flutter_localizations --sdk=flutter
 flutter pub add flutter_bloc bloc_concurrency equatable dio get_it go_router connectivity_plus intl
-flutter pub add dev:bloc_test dev:mocktail flutter_lints
+flutter pub add dev:bloc_test dev:mocktail dev:flutter_lints
 
 # Optional — generated entities and states:
 flutter pub add freezed_annotation json_annotation
@@ -2717,8 +2718,9 @@ flutter pub add dev:build_runner dev:freezed dev:json_serializable
 ### Provider projects (medium)
 
 ```bash
+flutter pub add flutter_localizations --sdk=flutter
 flutter pub add provider equatable dio get_it go_router connectivity_plus intl
-flutter pub add dev:mocktail flutter_lints
+flutter pub add dev:mocktail dev:flutter_lints
 ```
 
 ### `pubspec.yaml` — essential parts
