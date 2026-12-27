@@ -4,6 +4,10 @@
 
 English: [README.md](README.md)
 
+<p align="center">
+<img src="images/cover.png" alt="هيكل المجلدات في السكل: مجلد lib/src وفيه core و features و localization و routing، وكل ميزة مقسمة إلى data و domain و presentation، ومجلد test بنفس تقسيم lib" width="100%">
+</p>
+
 وش تغطي، وكله في ملف واحد [SKILL.md](SKILL.md):
 
 - **الهيكل:** تقسيم `lib` و `test` كامل، وقواعد الطبقات، ومتى تختار Bloc ومتى Provider

@@ -4,6 +4,10 @@ A skill for Claude Code and Codex that makes the agent build Flutter apps with o
 
 العربية: [README.ar.md](README.ar.md)
 
+<p align="center">
+<img src="images/cover.png" alt="Folder structure the skill uses: lib/src with core, features, localization and routing, each feature split into data, domain and presentation, and a test folder that mirrors lib" width="100%">
+</p>
+
 What it covers, all in one file, [SKILL.md](SKILL.md):
 
 - **Structure:** the full `lib/` and `test/` layout, the layer rules, and when to pick Bloc or Provider
